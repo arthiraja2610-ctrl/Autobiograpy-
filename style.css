@@ -1,0 +1,51 @@
+/* Simple clean style */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background-color: #000;  /* Black background */
+    color: #fff;             /* White text */
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header .subtitle {
+    margin: 5px 0 0 0;
+    color: #fff;  /* White subtitle text */
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+ul {
+    margin-top: 5px;
+    padding-left: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ececec;
+    margin-top: 20px;
+}
